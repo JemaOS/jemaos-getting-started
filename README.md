@@ -67,13 +67,15 @@ Si le démarrage automatique ne se déclenche pas sur une configuration matérie
 
 ## ♻️ Guide de Compatibilité & Économie Circulaire
 
-JemaOS optimise et prolonge la vie des ordinateurs compatibles de 2010 à 2025 :
+Le Dispositif Jema adopte désormais une **architecture universelle**, conçue pour fonctionner sur une large gamme d'ordinateurs équipés de processeurs Intel ou AMD.
 
-| Dispositif Jema | Architecture Cible | Compatibilité |
+Une seule version pour simplifier le déploiement, réduire les contraintes matérielles et prolonger la durée de vie des équipements existants.
+
+| Dispositif Jema | Architecture cible | Compatibilité |
 | :--- | :--- | :--- |
-| **Intel Legacy Edition** | Core i3/i5/i7 (Gen 2 à 7) | Modèles 2010 — 2017 |
-| **Intel Modern Edition** | Intel Core i3/i5/i7 (Gen 8+) | Modèles 2018 — 2025 |
-| **AMD Edition** | Tous processeurs AMD | Modèles 2010 — 2025 |
+| **Universal Edition** | Processeurs Intel & AMD | Ordinateurs de 2010 à aujourd'hui |
+
+**Un seul dispositif, une compatibilité étendue, sans distinction entre Intel et AMD.**
 
 ---
 
