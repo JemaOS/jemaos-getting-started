@@ -88,6 +88,5 @@ Une seule version pour simplifier le déploiement, réduire les contraintes mat�
 
 ---
 
-### 🌐 JEMA TECHNOLOGY SAS
-**Souveraineté Numérique & Économie Circulaire**
-[Découvrir notre mission : jematechnology.fr](https://jematechnology.fr)
+- 🏢 **Site officiel :** [jematechnology.fr](https://jematechnology.fr) — Découvrir notre entreprise, notre vision et notre écosystème.
+- 🛒 **Boutique officielle :** [jemaos.com](https://www.jemaos.com/) — Découvrir et acheter les Dispositifs Jema.
